@@ -126,6 +126,7 @@ alias c='clear'
 alias bandit='ssh bandit.labs.overthewire.org -p 2220 -l'
 alias e='exit'
 alias mv='mv -i'
+alias diario='nano ~/diario/diario.md'
 
 # Prompt
 PS1='\[\e[1;35m\]ℵ₀ \[\e[1;32m\]\u@\h \[\e[1;34m\]\w\[\e[0m\]\$: '
