@@ -132,3 +132,7 @@ alias gits='git status'
 
 # Prompt
 PS1='\[\e[1;35m\]ℵ₀ \[\e[1;32m\]\u@\h \[\e[1;34m\]\w\[\e[0m\]\$: '
+
+
+#modifica ad-hoc per --porcelain
+
